@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 300px;
+}
+
+input[type="file"] {
+    margin: 10px 0;
+    padding: 8px;
+}
+
+img {
+    display: none;
+    width: 100%;
+    margin-top: 15px;
+    border-radius: 10px;
+    border: 2px solid #66a6ff;
+}
